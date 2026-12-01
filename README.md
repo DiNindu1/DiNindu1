@@ -1,4 +1,4 @@
-
+ 
 <!-- Profile Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Dinindu%20Subasinghe&fontSize=40&fontColor=ffffff&fontAlignY=40" width="100%" alt="Dinindu Subasinghe profile banner" />
@@ -7,7 +7,7 @@
 <h3 align="center">BICT (Hons) Undergraduate | University of Kelaniya</h3>
 
 <p align="center">
-  <strong>Software Engineering | Cloud & DevOps | Cybersecurity</strong>
+  <strong>Cloud Computing | DevOps | Cybersecurity | Computer Networking</strong>
 </p>
 
 <p align="center">
@@ -23,102 +23,165 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Bachelor of Information and Communication Technology (Honours)** undergraduate at the **University of Kelaniya**, following the **Software Systems pathway**.
+I'm a **Bachelor of Information and Communication Technology (Honours)** undergraduate at the **University of Kelaniya, Sri Lanka**.
 
-I have a strong interest in **Software Engineering, Backend Development, Cloud Computing, DevOps, and Cybersecurity**. I'm particularly interested in understanding how software systems are designed, developed, deployed, secured, and maintained.
+My primary interests lie in **Cloud Computing, DevOps, Cybersecurity, Computer Networking, and Distributed Systems**. I'm particularly interested in understanding how modern infrastructure works, how applications are deployed and managed, and how systems can be made more reliable, scalable, automated, and secure.
 
-I enjoy exploring the relationship between software and infrastructure — from writing backend applications and working with databases to understanding Linux systems, cloud environments, networking, and automation.
+I enjoy working with programming, Linux environments, databases, networking concepts, and system-level technologies. I see programming as an important tool for solving infrastructure problems, automating processes, and developing practical technical solutions.
 
-I believe in learning through hands-on experimentation, problem-solving, and building practical projects. My goal is to develop the technical knowledge and engineering mindset needed to build reliable, scalable, and secure software systems.
+I'm also interested in **technology research**, particularly Cloud Security, AI-driven Cybersecurity, Network Automation, and Distributed Computing. In the long term, I hope to pursue postgraduate studies and contribute to research and academia.
+
+I believe in learning through experimentation, practical projects, technical collaboration, and continuous improvement.
 
 ---
 
-## 🛠️ Technical Interests
+## 🎯 Technical Interests
 
-### 💻 Software Engineering & Backend Development
-- Programming fundamentals and problem-solving
-- Backend application development
-- RESTful APIs and system design
-- Database design and management
-- Software development principles
-
-### ☁️ Cloud Computing & DevOps
-- Cloud computing and infrastructure management
-- Docker and containerization
-- CI/CD and deployment automation
+### ☁️ Cloud Computing & Infrastructure
+- Cloud architecture and infrastructure management
+- Cloud deployment and resource management
+- Virtualization and containerization
 - Infrastructure as Code (IaC)
-- Application deployment and monitoring
+- Cloud security and identity management
+- Distributed and cloud-native systems
 
-### 🐧 Linux & Systems
-- Linux fundamentals and command-line tools
-- Operating systems and system administration
-- Process and file management
-- System troubleshooting
-- Shell scripting and automation
+### ⚙️ DevOps & Platform Engineering
+- CI/CD pipeline development
+- Deployment automation
+- Docker and container orchestration
+- Infrastructure automation
+- System monitoring and observability
+- Reliability and performance optimization
+
+### 🔐 Cybersecurity
+- Network and infrastructure security
+- Defensive security and security monitoring
+- Security log analysis
+- Cloud security
+- Security automation
+- AI-assisted threat and anomaly detection
 
 ### 🌐 Computer Networking
 - TCP/IP and network protocols
-- Network architecture and fundamentals
-- Network troubleshooting
-- Network infrastructure and security
+- Network architecture and infrastructure
+- Network monitoring and troubleshooting
+- Wireless and mobile communication
+- Software-Defined Networking (SDN)
+- Network automation
 
-### 🔐 Cybersecurity
-- Cybersecurity fundamentals
-- Application and infrastructure security
-- System and network security
-- Security monitoring and incident response
-- Cloud security fundamentals
+### 🐧 Linux & Systems Administration
+- Linux system administration
+- Command-line tools and shell scripting
+- Operating systems and system fundamentals
+- Server configuration and management
+- System troubleshooting and automation
+
+### 💻 Programming & Software Engineering
+- Python and C programming
+- Backend development and REST APIs
+- Data structures and algorithms
+- Database design and management
+- Software architecture fundamentals
+- Programming for automation and system tools
 
 ---
 
-## 💻 Technologies & Tools
+## 🛠️ Technologies & Tools
+
+### Programming & Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,js,html,css,postgres,mysql,linux,bash,git,github,docker,vscode" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css" alt="Programming technologies" />
 </p>
 
-*Currently developing my skills across these technologies through academic learning and practical experimentation.*
+### Databases & Systems
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,linux,bash" alt="Databases and systems technologies" />
+</p>
+
+### Development Tools & Infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" alt="Development tools" />
+</p>
+
+### Technologies I'm Exploring
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,kubernetes,ansible,prometheus,grafana" alt="Cloud and DevOps technologies" />
+</p>
+
+*These represent technologies I'm learning, using, or planning to explore. They do not indicate professional-level proficiency.*
 
 ---
 
-## 📚 Currently Learning
+## 📚 Currently Learning & Exploring
 
 - Data Structures and Algorithms
-- Software Engineering and System Design
-- Backend Development and REST APIs
-- Database Management Systems
+- Python programming and automation
+- TypeScript and backend development
 - Linux and System Administration
 - Computer Networking
 - Cloud Computing Fundamentals
 - Docker and Containerization
-- DevOps and CI/CD
+- CI/CD and DevOps Practices
 - Cybersecurity Fundamentals
+- Infrastructure as Code
+- Distributed Systems
+
+---
+
+## 🔬 Research Interests
+
+I'm interested in exploring the intersection of infrastructure, security, and intelligent systems.
+
+Some areas I'm particularly interested in include:
+
+- Cloud Security and Infrastructure Protection
+- AI-based Network Anomaly Detection
+- Cybersecurity Automation
+- Distributed Systems and Fault Tolerance
+- Cloud Resource Optimization
+- Network Automation and Software-Defined Networking
+- Containerization and Cloud-Native Technologies
+
+I'm looking forward to developing research skills through academic projects, experimentation, and collaboration.
 
 ---
 
 ## 🚀 Career Interests
 
-- Software Engineering
-- Backend Development
-- Cloud Engineering
-- DevOps Engineering
-- Site Reliability Engineering (SRE)
-- Platform Engineering
-- Cybersecurity and Cloud Security
+- Cloud Engineer
+- DevOps Engineer
+- Platform Engineer
+- Site Reliability Engineer (SRE)
+- Cloud Security Engineer
+- Cybersecurity Engineer
+- Network Automation Engineer
+- Infrastructure Engineer
+- Researcher in Cloud Computing and Cybersecurity
 
-I'm particularly interested in the intersection of **software, systems, infrastructure, automation, and security** — understanding how modern applications and infrastructure work together to deliver reliable and scalable services.
+My long-term goal is to develop expertise in **Cloud Computing, DevOps, and Cybersecurity**, while keeping opportunities open for postgraduate studies, research, and international career development.
 
 ---
 
 ## 🧠 My Learning Approach
 
 <p align="center">
-  <strong>Learn → Build → Break → Troubleshoot → Improve</strong>
+  <strong>Learn → Experiment → Build → Test → Troubleshoot → Improve</strong>
 </p>
 
-I believe engineering skills are developed through continuous practice. I combine technical documentation, hands-on labs, experimentation, and practical projects to understand concepts beyond theory.
+I believe technical knowledge becomes valuable when it can be applied to real-world problems.
 
-Rather than focusing only on learning technologies, I aim to understand how and why systems work.
+My learning approach focuses on:
+
+- Building practical projects rather than relying only on tutorials.
+- Understanding the fundamentals behind technologies.
+- Experimenting with Linux, cloud platforms, networking, and automation.
+- Learning from technical documentation and research papers.
+- Collaborating with other developers and contributing to open-source projects.
+- Documenting projects, challenges, and lessons learned.
 
 ---
 
@@ -137,28 +200,13 @@ Rather than focusing only on learning technologies, I aim to understand how and 
 
 ## 🎯 Current Goals
 
-- Strengthen programming and software engineering fundamentals
-- Build backend applications and RESTful APIs
-- Improve database design and management skills
-- Develop practical Linux and networking knowledge
-- Learn cloud platforms and infrastructure management
-- Practise Docker, CI/CD, and automation
-- Explore cybersecurity and secure software development
-- Build and document practical projects
-- Collaborate with developers and contribute to open-source projects
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with students, developers, engineers, and technology enthusiasts to exchange knowledge, collaborate on projects, and learn together.
-
-- 💼 **LinkedIn:** [Dinindu Subasinghe](https://www.linkedin.com/in/dinindu-subasinghe)
-- 💻 **GitHub:** [DiNindu1](https://github.com/DiNindu1)
-- 📧 **Email:** nawod.ndinindu@gmail.com
-
----
-
-<p align="center">
-  <i>Building software, understanding systems, and exploring technology one project at a time.</i>
-</p>
+- Strengthen programming and computer science fundamentals.
+- Improve Python automation and scripting skills.
+- Develop practical Linux and networking knowledge.
+- Build cloud infrastructure and monitoring projects.
+- Learn Docker, CI/CD, and Infrastructure as Code.
+- Explore cybersecurity and defensive security practices.
+- Develop practical DevOps and cloud engineering skills.
+- Participate in technical communities and collaborative projects.
+- Contribute to open-source software.
+- Explore research opportunities
