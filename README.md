@@ -188,7 +188,8 @@ My learning approach focuses on:
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=DiNindu1&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=DiNindu1&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiNindu1&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
