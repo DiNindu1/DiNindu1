@@ -194,7 +194,7 @@ My learning approach focuses on:
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DiNindu1&theme=github-dark&hide_border=true" alt="GitHub Contribution Streak" />
+<img src="./streak-stats.svg" alt="GitHub Contribution Streak" />
 </p>
 
 ---
